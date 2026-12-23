@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1720">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="ДЕПО • інтерактивний симулятор міського транспортного господарства. Обирай парк, керуй маршрутами і сідай за кермо.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="scene.css">
+  <link rel="stylesheet" href="management.css">
+  <link rel="stylesheet" href="drive.css">
+  <title>ДЕПО — Depot Manager</title>
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <aside id="side-nav" class="side-nav" aria-label="Розділи депо"></aside>
+    <main id="workspace" class="workspace">
+      <header id="topbar" class="topbar"></header>
+      <section id="kpis" class="kpi-strip" aria-label="Показники депо"></section>
+      <section id="view" class="view" aria-label="Поточний розділ" tabindex="-1"></section>
+    </main>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Розділи гри"></nav>
+  </div>
+  <div id="modal" class="modal" hidden></div>
+  <div id="toast-stack" class="toast-stack" aria-live="polite" role="status"></div>
+  <noscript>Для роботи транспортного симулятора ДЕПО потрібен JavaScript.</noscript>
+  <script src="engine.js"></script>
+  <script src="scene.js"></script>
+  <script src="management.js"></script>
+  <script src="drive.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

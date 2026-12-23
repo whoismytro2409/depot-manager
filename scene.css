@@ -1,0 +1,21 @@
+/* Depot Manager — responsive technical canvas cards */
+.ds-wrap{width:100%;min-width:0;display:flex;flex-direction:column;gap:7px;color:#e8f0ec}
+.ds-stage{position:relative;overflow:hidden;border-radius:15px;background:#a3b3a6;border:1px solid #597a7866;isolation:isolate;box-shadow:0 12px 30px #061b252c;aspect-ratio:1.73;min-height:320px}
+.ds-map .ds-stage{background:#162e3a;aspect-ratio:1.72}
+.ds-stage canvas{width:100%;height:100%;position:absolute;inset:0;display:block;touch-action:none}
+.ds-zoom{position:absolute;right:10px;bottom:10px;z-index:3;display:flex;gap:4px;flex-direction:column;padding:4px;border-radius:10px;background:#102b3bd9;border:1px solid #a6cec132;backdrop-filter:blur(8px)}
+.ds-zoom button{width:32px;height:32px;border:0;border-radius:7px;background:#ffffff13;color:#f1f8f2;font-size:19px;font-weight:600;cursor:pointer;font-family:inherit}
+.ds-zoom button:hover,.ds-zoom button:focus-visible{background:#75d9b138;outline:none}
+.ds-foot{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.ds-legend{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;flex:1}
+.ds-stat,.ds-route-chip{display:flex;align-items:center;gap:5px;color:#aebfbe;font-size:10px;border:1px solid #6c959a30;background:#1b3544;padding:5px 7px;border-radius:7px;font-family:inherit}
+.ds-stat b{font-weight:750;color:#e4eee6;font-variant-numeric:tabular-nums}
+.ds-stat i,.ds-route-chip i{display:inline-block;flex:none;width:7px;height:7px;border-radius:50%;background:var(--route-color,#81d9b2);box-shadow:0 0 7px var(--route-color,#81d9b2)}
+.ds-route-chip{cursor:pointer;max-width:100%;min-height:31px;color:#e3eeea}
+.ds-route-chip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ds-route-chip.chosen{border-color:var(--route-color);box-shadow:inset 0 0 10px #ffffff10}
+.ds-toggle{background:#1b3544;border:1px solid #69a3a54a;color:#adcfca;padding:7px 9px;border-radius:8px;display:flex;gap:6px;align-items:center;font-size:10px;font-weight:600;cursor:pointer;flex:none;font-family:inherit}
+.ds-toggle span{color:#83e2b5;font-size:9px}
+.ds-toggle.off span{color:#829691}
+.ds-hint{min-height:15px;font-size:10px;line-height:1.5;color:#9ab2b1;padding:0 2px}
+@media(max-width:620px){.ds-stage{border-radius:12px;min-height:240px;aspect-ratio:1.7}.ds-map .ds-stage{min-height:240px}.ds-zoom{right:6px;bottom:6px}.ds-zoom button{width:31px;height:31px;font-size:17px}.ds-stat,.ds-route-chip{font-size:9px;padding:5px 6px}.ds-toggle{font-size:9px;padding:6px}.ds-foot{gap:5px}}
